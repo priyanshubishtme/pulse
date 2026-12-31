@@ -22,7 +22,8 @@ app.use(helmet());
 app.use(cors({ origin: config.appUrl, credentials: true }));
 app.use(express.json({ limit: '10mb' }));
 app.use(cookieParser());
-app.use(morgan('dev'));
+// Redirect URLs can carry signed tokens. Keep paths and queries out of logs.
+app.use(morgan(':method :status :response-time ms'));
 
 // Core API Routes
 app.use('/api/auth', authRoutes);
