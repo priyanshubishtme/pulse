@@ -2,6 +2,10 @@
 
 > **PROJECT GUIDE | PRODUCT, SETUP AND OPERATIONS**
 
+**Where to start**
+
+Create a disposable short link and set an expiry. Check the redirect before and after expiry, then inspect the analytics. Avoid putting private destinations or signed URLs in bug reports.
+
 ## Contents
 
 - [Problem statement](#problem-statement)

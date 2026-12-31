@@ -4,3 +4,6 @@ build/
 .env
 .DS_Store
 coverage/
+
+# Local HTTP and development logs
+*.log
